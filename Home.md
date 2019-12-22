@@ -11,10 +11,10 @@ Andra omgången: https://embed.sr.se/html/67608
 Html-koden bäddades in på följande sida:
 https://sverigesradio.se/sida/gruppsida.aspx?programid=3295&grupp=16930&artikel=7348062
 
-Och så här ser inbäddningskoden ut:<br>
-    <div class="html-blob">
+Och så här ser inbäddningskoden ut:
+    `<div class="html-blob">
         <iframe class="html-blob__iframe" scrolling="no" src="https://embed.sr.se/html/67608" data-iframe-id="67608"></iframe>
-    </div>
+    </div>`
 
 
 
