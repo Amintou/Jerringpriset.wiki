@@ -3,14 +3,19 @@ Welcome to the Jerringpriset wiki!
 Jerringprisets bildelement och design är skapade av Aminata Merete Grut.<br> 
 Script och html-kod för inbäddning via html-blobb är skapade av Niklas Emilsson.
 
-Html-koden bäddades in på följande sida:
-https://sverigesradio.se/sida/gruppsida.aspx?programid=3295&grupp=16930&artikel=7348062
-
 html-blobben är en yta som bäddas in via SR:s "sandbox".
 De aktuella html-blobbarna skapas separat och har nummer.
 
 Första omgången: https://embed.sr.se/html/xxxxx <br>
 Andra omgången: https://embed.sr.se/html/67608
+
+Html-koden bäddades in på följande sida:
+https://sverigesradio.se/sida/gruppsida.aspx?programid=3295&grupp=16930&artikel=7348062
+
+Och så här ser inbäddningskoden ut: <br>
+    <div class="html-blob">
+        <iframe class="html-blob__iframe" scrolling="no" src="https://embed.sr.se/html/67608" data-iframe-id="67608"></iframe>
+    </div>
 
 Designen inleddes med arbete i Adobe XD, där utvecklaren fick länk till exportsida för utveckling.
 Vi upptäckte sedan att det också fungerade bra att arbeta med export av SVG-filer för att få de data som behövdes. 
@@ -24,5 +29,3 @@ Den slutliga html-koden som bäddas in på sidan utgörs av kodsnuttar eller sni
 Detta sätt att arbeta har sparat mycket tid och arbete i utvecklingen, eftersom text och länkar är så lätta att redigera. Vi kunde på detta sätt också starta vår utveckling mycket tidigare än om vi skulle behövt vänta på kandidaternas namn, länkarna till ljud och motvieringstexterna. 
 
 Aminata 2019-12-20
-
-
