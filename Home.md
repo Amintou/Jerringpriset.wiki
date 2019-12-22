@@ -17,8 +17,12 @@ Vi upptäckte sedan att det också fungerade bra att arbeta med export av SVG-fi
 I slutfasen gick vi över till att arbeta med Adobe Photoshop för skiss och export av PNG som underlag (som laddades upp som fil till SR:s webb).
 
 Koden har i det här utförandet lagts ovanpå bildelement som skapats i Adobe Photoshop och sparats ner som png.
-Några statiska grafiska element ligger kvar i bildelementen: loggor i bild, namn på idrottaren, inledande fras. Andra element har skapats med hjälp av kod: "play"-knappen och ring runt den, CTA-knappar, text på CTA, ram runt CTA, text direkt under CTA, mörk platta under bilden och text i grönt "Motivering", samt ram runt hela grafiken. Även ett script för slumpgenerator har skapats.
+Några statiska grafiska element ligger kvar i bildelementen: loggor i bild, namn på idrottaren, inledande fras. Andra element har skapats med hjälp av kod: "play"-knappen och ring runt den, CTA-knappar, typsnitt och text på CTA, ram runt CTA, text direkt under CTA, mörk platta under bilden och text i grönt "Motivering", samt ram runt hela grafiken. Även ett script för slumpgenerator har skapats.
 
-Koden är densamma för all grafik, det enda som varierar är länkarna till de olika funktionerna: ljud, bild, telefonnummer för röstning, webbadress för att rösta, djuplänk till SVT:s app DUO. Kodsnuttarna skiljs åt av ett komma och text samt länkar är enkelt redaktörbara för webbredaktörer. Script för slumpgenerator har också infogats, detta göra att olika kandidater visas i topp varje gång användaren uppdaterar sidan. 
+Den slutliga html-koden som bäddas in på sidan utgörs av kodsnuttar eller snippets som är uppbyggda på samma sätt, med redaktörbar text och redaktörbara länkar till de olika funktionerna: ljud, bild, telefonnummer för röstning, webbadress för att rösta, djuplänk till SVT:s app DUO och motiveringstext. Kodsnuttarna skiljs åt av ett komma. Text och länkar är enkelt redaktörbara för webbredaktörer med lite kunskap om html. Script för slumpgenerator har också infogats, detta gör att olika kandidater visas i topp varje gång användaren uppdaterar sidan. 
+
+Detta sätt att arbeta har sparat mycket tid och arbete i utvecklingen, eftersom text och länkar är så lätta att redigera. Vi kunde på detta sätt också starta vår utveckling mycket tidigare än om vi skulle behövt vänta på kandidaternas namn, länkarna till ljud och motvieringstexterna. 
+
+Aminata 2019-12-20
 
 
