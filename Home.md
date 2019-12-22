@@ -1,11 +1,10 @@
 Welcome to the Jerringpriset wiki!
 
 Jerringprisets bildelement och design är skapade av Aminata Merete Grut.<br> 
-Script och html-kod för inbäddning via html-blobb är skapade av Niklas Emilsson.
+Script och html-kod för inbäddning via html-blobb(*) är skapade av Niklas Emilsson.
 
-html-blobben är en yta som bäddas in via SR:s "sandbox".
-De aktuella html-blobbarna skapas separat och har nummer.
-
+(*) html-blobben är en yta som bäddas in via SR:s "sandbox".
+De aktuella html-blobbarna skapas separat och har nummer.<br>
 Första omgången: https://embed.sr.se/html/xxxxx <br>
 Andra omgången: https://embed.sr.se/html/67608
 
