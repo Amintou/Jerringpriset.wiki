@@ -6,10 +6,10 @@ Script och html-kod för inbäddning via html-blobb är skapade av Niklas Emilss
 Html-koden bäddades in på följande sida:
 https://sverigesradio.se/sida/gruppsida.aspx?programid=3295&grupp=16930&artikel=7348062
 
-html-blobben är en yta som bäddas in via SR:s "sandbox"
+html-blobben är en yta som bäddas in via SR:s "sandbox".
 De aktuella html-blobbarna skapas separat och har nummer
 
-Första omgången: https://embed.sr.se/html/xxxxx
+Första omgången: https://embed.sr.se/html/xxxxx <br>
 Andra omgången: https://embed.sr.se/html/67608
 
 Designen inleddes med arbete i Adobe XD, där utvecklaren fick länk till exportsida för utveckling.
