@@ -1,6 +1,6 @@
 Welcome to the Jerringpriset wiki!
 
-Jerringprisets bildelement och design är skapade av Aminata Merete Grut. 
+Jerringprisets bildelement och design är skapade av Aminata Merete Grut.<br> 
 Script och html-kod för inbäddning via html-blobb är skapade av Niklas Emilsson
 
 Html-koden bäddades in på följande sida:
