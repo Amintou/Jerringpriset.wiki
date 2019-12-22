@@ -14,7 +14,7 @@ Andra omgången: https://embed.sr.se/html/67608
 
 Designen inleddes med arbete i Adobe XD, där utvecklaren fick länk till exportsida för utveckling.
 Vi upptäckte sedan att det också fungerade bra att arbeta med export av SVG-filer för att få de data som behövdes. 
-I slutfasen gick vi över till att arbeta med Adobe Photoshop för skiss och export av PNG som underlag.
+I slutfasen gick vi över till att arbeta med Adobe Photoshop för skiss och export av PNG som underlag (som laddades upp som fil på webben).
 
 Koden har i det här utförandet lagts ovanpå ett bildelement som skapats i Adobe Photoshop och sparats ner som png.
 Några statiska grafiska element ligger kvar i bildelementen: loggor i bild, namn på idrottaren, inledande fras. Andra element har skapats med hjälp av kod: "play"-knappen och ring runt den, CTA-knappar, text på CTA, ram runt CTA, text direkt under CTA, mörk platta under bilden och text i grönt "Motivering", samt ram runt hela grafiken. 
