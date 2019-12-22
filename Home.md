@@ -11,11 +11,11 @@ Andra omgången: https://embed.sr.se/html/67608
 Html-koden bäddades in på följande sida:
 https://sverigesradio.se/sida/gruppsida.aspx?programid=3295&grupp=16930&artikel=7348062
 
-Och så här ser inbäddningskoden ut: <br>
+Och så här ser inbäddningskoden ut:
     <div class="html-blob">
         <iframe class="html-blob__iframe" scrolling="no" src="https://embed.sr.se/html/67608" data-iframe-id="67608"></iframe>
     </div>
-
+<br>
 Designen inleddes med arbete i Adobe XD, där utvecklaren fick länk till exportsida för utveckling.
 Vi upptäckte sedan att det också fungerade bra att arbeta med export av SVG-filer för att få de data som behövdes. 
 I slutfasen gick vi över till att arbeta med Adobe Photoshop för skiss och export av PNG som underlag (som laddades upp som fil till SR:s webb).
