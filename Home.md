@@ -17,6 +17,7 @@ Och så här ser inbäddningskoden ut:<br>
     </div>
 
 
+
 Designen inleddes med arbete i Adobe XD, där utvecklaren fick länk till exportsida för utveckling.
 Vi upptäckte sedan att det också fungerade bra att arbeta med export av SVG-filer för att få de data som behövdes. 
 I slutfasen gick vi över till att arbeta med Adobe Photoshop för skiss och export av PNG som underlag (som laddades upp som fil till SR:s webb).
